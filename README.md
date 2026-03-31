@@ -1,1 +1,1 @@
-To be or not to be, that is the question.
+Do or do not, there is no try.
